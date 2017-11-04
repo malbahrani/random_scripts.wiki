@@ -29,7 +29,14 @@ Search a set of directories and execute a command using `find`:
 - `-type`: the type of object to be search `d` or `f`, namely directory or file.  
 - `-not` and `-name`: find any directory or file that does not have the specified name.  
 - `-exec`: used to specify a command to be executed on the found directory(s) or file(s).
-- `\;`: these symbols must be used at the end of `find` command after using `-exec` option.
+- `\;`: these symbols must be used at the end of `find` command after using `-exec` option.  
+  
+Draw a hierarchical structure of the directories using `tree`:   
+
+`tree -d -C -L 1`  
+- `-d`: specifies directories.  
+- `-C`: color the the directories.  
+- `-L`: the depth of the tree.  
     
 # Pandas scripts:  
 
