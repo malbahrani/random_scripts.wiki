@@ -5,10 +5,16 @@ Append a header using `sed`:
 `sed -i $'1 i\id\tfilename\tmd5\tsize\tstate' segment_a[b-z]`
   
 - `$`: permits adding `\t`, `\n` to the expression.  
-- `segment_a[b-z]`: this will append to the `segment_a` files that its name ends with `[b-z]` letters  
+- `segment_a[b-z]`: this will append to the `segment_a` files that its name ends with `[b-z]` letters.  
+  
+Split large file into file with smaller chunks using `split`:  
 
-
-
+`split -l 50 manifest.txt segment_`  
+  
+- `-l` option to specifies the number of lines (chunks) that we would like to be in each of the smaller files.  
+- `manifest.txt`, is the large `filename` to be chunked.  
+- `segment_`, is a prefix that will be used in front of each of the smaller files' names.  
+    
 # Pandas scripts:  
 
 Know the maximum width of columns:   
