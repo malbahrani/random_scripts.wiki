@@ -14,6 +14,14 @@ Split large file into file with smaller chunks using `split`:
 - `-l` option to specifies the number of lines (chunks) that we would like to be in each of the smaller files.  
 - `manifest.txt`, is the large `filename` to be chunked.  
 - `segment_`, is a prefix that will be used in front of each of the smaller files' names.  
+  
+Run a command iteratively on each of the files using a `for` loop:  
+```
+for file in ./*  
+do  
+    gdc-client download -m "$file"  
+done
+```       
     
 # Pandas scripts:  
 
