@@ -37,6 +37,14 @@ Draw a hierarchical structure of the directories using `tree`:
 - `-d`: specifies directories.  
 - `-C`: color the the directories.  
 - `-L`: the depth of the tree.  
+
+Listing all the directory under current directory using `ls`:
+
+`ls -d */`
+
+Listing all `.fastq` files inside each of the children directories using `ls` *[NEED TO DOUBLE CHECK THIS CMD]*
+
+`ls */ *.fastq`  
     
 # Pandas scripts:  
 
