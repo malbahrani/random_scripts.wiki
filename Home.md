@@ -45,7 +45,11 @@ Listing all the directory under current directory using `ls`:
 Listing all `.fastq` files inside each of the children directories using `ls` *[NEED TO DOUBLE CHECK THIS CMD]*
 
 `ls */ *.fastq`  
-    
+
+Count the number of pattern matching in `vim` using `gn` flag:  
+
+`:%s/pattern//gn`   
+
 # Pandas scripts:  
 
 Know the maximum width of columns:   
@@ -69,4 +73,13 @@ Sort DataFrame column using `.sort_values()` method:
 
 Run python script file inside `ipython`:
 
-`%run "C:\code\python_code.py"` 
+`%run "C:\code\python_code.py"`
+
+Access each file in each of the sub-directories (children) using `glob` method:  
+```
+import glob
+files = glob.glob('/parent_directory/**/*.htseq_count.txt')
+
+``` 
+- `**` matched 0 or more sub-directories (children directories).  
+- the `* in ``*.htseq_count.txt` is expanded to every file ending with `.htseq_count.txt.
