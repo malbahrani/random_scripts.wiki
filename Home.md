@@ -59,4 +59,8 @@ Adjust the the width, by simply assigning a value:
 Extract string from column values:  
 
 `pd.Series.extract('(TCGA-\w{2}\-)', expand=False)`  
-- I am using `(` and `)` to signify the `capturing group` i.e. the group of regex that I want to capture.     
+- I am using `(` and `)` to signify the `capturing group` i.e. the group of regex that I want to capture.  
+
+Sort DataFrame column using `.sort_values()` method:  
+
+`df_expre.sort_values('case_ids')`     
