@@ -63,4 +63,10 @@ Extract string from column values:
 
 Sort DataFrame column using `.sort_values()` method:  
 
-`df_expre.sort_values('case_ids')`     
+`df_expre.sort_values('case_ids')`    
+
+# Jupyter/iPython tricks:  
+
+Run python script file inside `ipython`:
+
+`%run "C:\code\python_code.py"` 
