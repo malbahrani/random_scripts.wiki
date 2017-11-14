@@ -67,7 +67,15 @@ Extract string from column values:
 
 Sort DataFrame column using `.sort_values()` method:  
 
-`df_expre.sort_values('case_ids')`    
+`df_expre.sort_values('case_ids')`
+
+Count Number of `NaN in a dataframe:  
+ 
+`df.isnull().T.any().T.sum()`  
+
+Find the rows that have`NaN` values in a dataframe:   
+
+`df[df.isnull().T.any().T]`   
 
 # Jupyter/iPython tricks:  
 
