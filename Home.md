@@ -48,7 +48,11 @@ Listing all `.fastq` files inside each of the children directories using `ls` *[
 
 Count the number of pattern matching in `vim` using `gn` flag:  
 
-`:%s/pattern//gn`   
+`:%s/pattern//gn`
+
+Configure Git command-line colors in the server
+
+`git config --global color.ui true`     
 
 # Pandas scripts:  
 
@@ -82,9 +86,6 @@ Find the rows that have`NaN` values in a dataframe:
 Run python script file inside `ipython`:
 
 `%run "C:\code\python_code.py"`
-
-Configure Git command-line colors in the server
-`git config --global color.ui true`  
 
 Access each file in each of the sub-directories (children) using `glob` method:  
 ```
