@@ -83,6 +83,9 @@ Run python script file inside `ipython`:
 
 `%run "C:\code\python_code.py"`
 
+Configure Git command-line colors in the server
+`git config --global color.ui trure`  
+
 Access each file in each of the sub-directories (children) using `glob` method:  
 ```
 import glob
