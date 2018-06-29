@@ -68,6 +68,7 @@ Extract string from column values:
 
 `pd.Series.extract('(TCGA-\w{2}\-)', expand=False)`  
 - I am using `(` and `)` to signify the `capturing group` i.e. the group of regex that I want to capture.  
+- __Note__: Make sure the series is essentially `str` object using the `dtype` method.  In case the type is vague, use `.apply(str)` method on the series to change its type to `str` object. 
 
 Sort DataFrame column using `.sort_values()` method:  
 
