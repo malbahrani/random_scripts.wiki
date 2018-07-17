@@ -54,6 +54,12 @@ Configure Git command-line colors in the server
 
 `git config --global color.ui true`     
 
+# Python core tricks:
+
+Suppress warning message while executing python program:
+
+`python -W ignore file.py`  
+
 # Pandas scripts:  
 
 Know the maximum width of columns:   
