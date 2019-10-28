@@ -1,5 +1,15 @@
 # Unix scripts:
 
+Transfer directories/files from one server to another one using `rsync`:
+
+`rsync` `-avp` `--progress` `<SOURCE PATH>` `<YOUR_USER@YOUR_SERVER.XX.EDU>:TARGET PATH`
+
+``
+
+[Need to add documentation to this useful command]
+
+---
+
 Define a new command/variable in `PATH`:
 
 `vim ~/.bash_profile`, and then:
@@ -8,7 +18,7 @@ Inside the opened file, `.bash_profile`: add the path of your program or whateve
 
 Then run, `source` `~/.bash_profile` to apply the changes.   
 
-------
+---
 
 Append a header using `sed`:  
 
