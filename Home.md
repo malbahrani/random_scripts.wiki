@@ -1,5 +1,15 @@
 # Unix scripts:
 
+Define a new command/variable in `PATH`:
+
+`vim ~/.bash_profile`, and then:
+
+Inside the opened file, `.bash_profile`: add the path of your program or whatever to the `PATH` variable by adding `:`, then the path.
+
+Then run, `source` `~/.bash_profile` to apply the changes.   
+
+------
+
 Append a header using `sed`:  
 
 `sed -i $'1 i\id\tfilename\tmd5\tsize\tstate' segment_a[b-z]`
