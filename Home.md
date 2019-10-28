@@ -4,8 +4,6 @@ Transfer directories/files from one server to another one using `rsync`:
 
 `rsync` `-avp` `--progress` `<SOURCE PATH>` `<YOUR_USER@YOUR_SERVER.XX.EDU>:TARGET PATH`
 
-``
-
 [Need to add documentation to this useful command]
 
 ---
